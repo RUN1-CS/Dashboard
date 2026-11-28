@@ -73,12 +73,6 @@ docker compose up -d --build
 
 ---
 
-## 💖 Support / Patreon
-
-If you enjoy this project and want to support development, check out my Patreon: [https://www.patreon.com/cw/RUN1_IT](https://www.patreon.com/cw/RUN1_IT)
-
----
-
 ## 📄 License
 
 Open-source under the [MIT License](LICENSE)
